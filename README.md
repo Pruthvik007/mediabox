@@ -6,11 +6,11 @@
 ![SEO](https://img.shields.io/badge/SEO-100-brightgreen)
 ![PWA](https://img.shields.io/badge/PWA-100-brightgreen)
 
-**View at:** [MediaBox App](https://pruthvik007.github.io/mediabox/)
+**View at:** [MediaBox App](https://mediabox.saipruthvik.in)
 
 ## Description
 
-MediaBox is an application designed for users to easily access information about movies and TV shows. With a sleek interface and user-friendly design, MediaBox allows users to browse through a vast library of movies and TV shows, view details, watch trailers, and even stream media directly within the app. Additionally, MediaBox allows users to perform advanced filtering of movies and shows based on genres, categories, and production companies.
+MediaBox is an application designed for users to easily access information about movies and TV shows. With a sleek interface and user-friendly design, MediaBox allows users to browse through a vast library of movies and TV shows, view details and watch trailers. Additionally, MediaBox allows users to perform advanced filtering of movies and shows based on genres, categories, and production companies.
 
 ## Technologies Used
 
@@ -28,11 +28,11 @@ MediaBox is built using the following technologies:
 
 - **Responsive Design**: MediaBox is optimized for various devices, ensuring a seamless user experience across desktop, tablet, and mobile screens.
 - **Advanced Filtering**: Users can filter movies and shows based on genres, categories, and production companies for a more personalized browsing experience.
-- **Continuous Integration/Continuous Deployment (CI/CD)**: GitHub Actions are utilized for automated CI/CD pipelines, streamlining the development and deployment process.
+- **Continuous Integration/Continuous Deployment (CI/CD)**: GitHub Actions build and lint every change, and Vercel deploys main.
 - **Reusable Components**: MediaBox follows best practices by implementing reusable components, promoting code reusability and maintainability.
 - **Caching with React Query**: Duplicate requests are avoided through efficient caching with React Query, enhancing performance and reducing server load.
 - **Customizable Themes**: Users can switch between two themes, allowing for personalized viewing experiences.
-- **Trailers and Media Playback**: MediaBox enables users to watch trailers and stream media directly within the application, providing a comprehensive entertainment experience.
+- **Trailers**: MediaBox enables users to watch official trailers directly within the application.
 - **Lighthouse Ratings**: MediaBox has earned perfect Lighthouse scores in Performance, Accessibility, Best Practices, and SEO.
 
 ## LightHouse Results
@@ -58,7 +58,7 @@ To install and run MediaBox locally, follow these steps:
 4. Add your TMDB API Key:
    Create a .env file in the root of the project and add your TMDB API key:
    ```plaintext
-     VITE_TMDB_API_KEY=your_tmdb_api_key_here
+     TMDB_API_KEY=your_tmdb_api_key_here
    ```
 5. Start the development server:
    ```bash
@@ -67,4 +67,4 @@ To install and run MediaBox locally, follow these steps:
 
 ## Usage
 
-Once the development server is running, you can access the application at http://localhost:5173/mediabox/ in your web browser. Browse through the media library, filter content, watch trailers, and enjoy the seamless experience provided by MediaBox.
+Once the development server is running, you can access the application at http://localhost:5173/ in your web browser. Browse through the media library, filter content, watch trailers, and enjoy the seamless experience provided by MediaBox.

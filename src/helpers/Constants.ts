@@ -13,8 +13,8 @@ export const CONSTANTS = {
     upcoming: "Upcoming",
   },
   ENV: {
-    TMDB_API_KEY: import.meta.env.VITE_TMDB_API_KEY,
-    BASE_URL: "/mediabox/",
+    TMDB_API_KEY: import.meta.env.TMDB_API_KEY,
+    BASE_URL: "/",
     TMDB_API_BASE_URL: "https://api.themoviedb.org/3/",
     TMDB_API_IMAGE_URL: "https://image.tmdb.org/t/p/",
   },
